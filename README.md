@@ -35,5 +35,4 @@ I'm trying to build strong practical skills in cybersecurity and move into bug b
 ---
 
 ## Contact
-- GitHub: (your username)
-- LinkedIn: (your link)
+ilyasrida900@gmail.com
